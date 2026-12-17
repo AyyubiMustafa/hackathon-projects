@@ -1,0 +1,286 @@
+:root {
+    --dw-primary: #003580;
+    --dw-dark: #001f4d;
+    --dw-gold: #f5b400;
+    --dw-red: #d71920;
+    --dw-gray-bg: #f3f6fa;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #222;
+    background-color: #fff;
+}
+
+/* 1. Top Utility Header */
+.dw-topbar {
+    background-color: var(--dw-dark);
+    color: #e6ecf5;
+    font-size: 0.82rem;
+}
+
+.dw-topbar a {
+    color: #e6ecf5;
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.dw-topbar a:hover {
+    color: var(--dw-gold);
+}
+
+/* 2. Main Navigation Bar */
+.dw-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dw-logo-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.dw-logo-emblem {
+    background: var(--dw-primary);
+    color: #fff;
+    font-weight: 900;
+    padding: 6px 12px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    font-size: 1.15rem;
+    border-bottom: 3px solid var(--dw-gold);
+}
+
+.dw-logo-text {
+    line-height: 1.1;
+    color: var(--dw-primary);
+    font-weight: 800;
+    font-size: 1.05rem;
+}
+
+.dw-logo-text small {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #555;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.dw-navbar .nav-link {
+    color: #1c2b42;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 0.6rem 0.85rem;
+    text-transform: uppercase;
+}
+
+.dw-navbar .nav-link:hover,
+.dw-navbar .nav-link.active {
+    color: var(--dw-primary);
+}
+
+.btn-dw-red {
+    background-color: var(--dw-red);
+    border-color: var(--dw-red);
+    color: #fff;
+    font-weight: 700;
+}
+
+.btn-dw-red:hover {
+    background-color: #b51218;
+    border-color: #b51218;
+    color: #fff;
+}
+
+.btn-dw-gold {
+    background-color: var(--dw-gold);
+    border-color: var(--dw-gold);
+    color: #111;
+    font-weight: 700;
+}
+
+.btn-dw-gold:hover {
+    background-color: #dda200;
+    border-color: #dda200;
+    color: #111;
+}
+
+/* 3. Hero Banner & Floating Booking Widget */
+.dw-hero-slide {
+    min-height: 450px;
+    background:
+        linear-gradient(95deg, rgba(0, 31, 77, 0.92) 0%, rgba(0, 53, 128, 0.78) 55%, rgba(0, 31, 77, 0.55) 100%),
+        repeating-linear-gradient(-45deg,
+            #0a367a,
+            #0a367a 18px,
+            #082d66 18px,
+            #082d66 36px);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0 7.5rem;
+}
+
+.dw-booking-wrapper {
+    margin-top: -5.5rem;
+    position: relative;
+    z-index: 20;
+}
+
+.dw-booking-panel {
+    background: #ffffff;
+    border-radius: 8px;
+    border-top: 4px solid var(--dw-gold);
+    box-shadow: 0 14px 35px rgba(0, 31, 77, 0.18);
+}
+
+.dw-booking-header {
+    background-color: var(--dw-primary);
+    color: #fff;
+    border-radius: 4px 4px 0 0;
+}
+
+.dw-tab-btn {
+    background: transparent;
+    border: none;
+    color: #dbe7fa;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.65rem 1.2rem;
+    border-bottom: 3px solid transparent;
+}
+
+.dw-tab-btn.active {
+    color: #fff;
+    border-bottom-color: var(--dw-gold);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Notice Ticker */
+.dw-ticker {
+    background-color: #eef3fb;
+    border-top: 1px solid #d7e2f2;
+    border-bottom: 1px solid #d7e2f2;
+    font-size: 0.88rem;
+}
+
+/* Section Headings (Daewoo underline accent style) */
+.dw-heading {
+    color: var(--dw-primary);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.dw-heading::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 64px;
+    height: 3px;
+    background-color: var(--dw-gold);
+}
+
+/* Service Cards */
+.dw-service-box {
+    background: #fff;
+    border: 1px solid #e3e9f2;
+    border-radius: 8px;
+    padding: 1.75rem 1.25rem;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.dw-service-box:hover {
+    border-color: var(--dw-primary);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0, 53, 128, 0.1);
+}
+
+.dw-service-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #eaf1fb;
+    color: var(--dw-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+    margin-bottom: 1rem;
+}
+
+/* App Promo Banner */
+.dw-app-banner {
+    background: linear-gradient(110deg, var(--dw-dark) 0%, var(--dw-primary) 100%);
+    color: #fff;
+}
+
+/* Project Cards */
+.dw-project-card {
+    border: 1px solid #dfe6f0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.2s ease;
+}
+
+.dw-project-card:hover {
+    transform: translateY(-4px);
+}
+
+.dw-project-top {
+    background-color: var(--dw-primary);
+    color: #fff;
+    padding: 1.25rem;
+    border-bottom: 3px solid var(--dw-gold);
+}
+
+/* Footer */
+.dw-footer {
+    background-color: var(--dw-dark);
+    color: #c8d4e6;
+    font-size: 0.9rem;
+}
+
+.dw-footer h5 {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    border-left: 3px solid var(--dw-gold);
+    padding-left: 10px;
+}
+
+.dw-footer a {
+    color: #c8d4e6;
+    text-decoration: none;
+}
+
+.dw-footer a:hover {
+    color: var(--dw-gold);
+}
+
+.dw-bottom-bar {
+    background-color: #001536;
+    color: #93a7c4;
+    font-size: 0.82rem;
+}
+
+/* Seat Grid inside Modal */
+.seat-btn {
+    width: 42px;
+    height: 38px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0;
+}
