@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daewoo Express Pakistan — Intercity Travel &amp; Logistics</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+
+    <!-- Top Utility Strip -->
+    <div class="top-bar py-1 d-none d-md-block">
+        <div class="container d-flex justify-content-between align-items-center small">
+            <div>
+                <i class="bi bi-telephone-fill me-1"></i> UAN: <strong>111-007-008</strong> (24/7)
+                <span class="mx-2">|</span>
+                <i class="bi bi-envelope-fill me-1"></i> info@daewoo.com.pk
+            </div>
+            <div>
+                <a href="#app" class="me-3">Daewoo Miles</a>
+                <a href="#projects">FastEx Cargo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fs-4" href="#">DAEWOO <span>EXPRESS</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link" href="#booking">Book Ticket</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Our Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Cargo &amp; Transit</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#app">Mobile App</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-sm btn-daewoo px-3 py-2" href="#booking">Purchase Ticket</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Hero Banner -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative text-center">
+            <span class="badge rounded-pill hero-badge mb-3">Intercity Coaches &bull; Cargo &bull; Mass Transit</span>
+            <h1 class="display-5 fw-bold mb-3">Daewoo Pakistan Express Bus Service</h1>
+            <p class="lead mx-auto mb-0" style="max-width: 720px;">
+                Safe, punctual, and comfortable intercity bus travel, cargo logistics, and urban mass transit across
+                Pakistan.
+            </p>
+        </div>
+    </header>
+
+    <!-- Ticket Search -->
+    <section id="booking" class="pb-5">
+        <div class="container">
+            <div class="booking-card p-4 p-md-5">
+                <h2 class="h5 fw-bold mb-3 text-uppercase" style="color: var(--daewoo-navy);">
+                    <i class="bi bi-ticket-perforated me-2" style="color: var(--daewoo-accent);"></i>
+                    Search Bus Schedule &amp; Availability
+                </h2>
+                <form class="row g-3 align-items-end">
+                    <div class="col-12 col-md-4">
+                        <label for="departureTerminal" class="form-label fw-semibold">Departure Terminal</label>
+                        <select id="departureTerminal" class="form-select form-select-lg">
+                            <option selected disabled value="">-- Select Departure --</option>
+                            <option value="KARACHI">Karachi Main (Sohrab Goth)</option>
+                            <option value="LAHORE">Lahore DHA / Kalma Chowk</option>
+                            <option value="ISLAMABAD">Faizabad (Islamabad)</option>
+                            <option value="RAWALPINDI">Rawalpindi (26 No.)</option>
+                            <option value="MULTAN">Multan Main</option>
+                            <option value="ABBOTTABAD">Abbottabad (Fawara Chowk)</option>
+                            <option value="RYK">Iqbalabad (RYK)</option>
+                            <option value="RASHAKAI">Rashakai</option>
+                            <option value="TALAGANG">Talagang</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <label for="arrivalTerminal" class="form-label fw-semibold">Arrival Terminal</label>
+                        <select id="arrivalTerminal" class="form-select form-select-lg">
+                            <option selected disabled value="">-- Select Arrival --</option>
+                            <option value="KARACHI">Karachi Main (Sohrab Goth)</option>
+                            <option value="LAHORE">Lahore DHA / Kalma Chowk</option>
+                            <option value="ISLAMABAD">Faizabad (Islamabad)</option>
+                            <option value="RAWALPINDI">Rawalpindi (26 No.)</option>
+                            <option value="MULTAN">Multan Main</option>
+                            <option value="ABBOTTABAD">Abbottabad (Fawara Chowk)</option>
+                            <option value="RYK">Iqbalabad (RYK)</option>
+                            <option value="RASHAKAI">Rashakai</option>
+                            <option value="TALAGANG">Talagang</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12 col-md-2">
+                        <label for="departureDate" class="form-label fw-semibold">Departure Date</label>
+                        <input id="departureDate" type="date" class="form-control form-control-lg" />
+                    </div>
+
+                    <div class="col-12 col-md-2 d-grid">
+                        <button type="submit" class="btn btn-daewoo btn-lg">Get Schedule</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-5 section-bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" style="color: var(--daewoo-navy);">Our Services</h2>
+                <p class="text-muted mb-0">Standards built around punctuality, safety, and passenger comfort.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-clock-history"></i></div>
+                        <h3 class="h5 fw-bold">On-Time Departure</h3>
+                        <p class="text-muted mb-0">
+                            Strict departure protocols and operational discipline keep journeys on schedule across
+                            terminals.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-shield-check"></i></div>
+                        <h3 class="h5 fw-bold">Safe Journey</h3>
+                        <p class="text-muted mb-0">
+                            Coaches feature emergency exits, safety hammers, and fire extinguishers with trained onboard
+                            staff.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-laptop"></i></div>
+                        <h3 class="h5 fw-bold">Online Ticket Booking</h3>
+                        <p class="text-muted mb-0">
+                            Reserve seats conveniently through the web portal or mobile app in a few steps.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-snow"></i></div>
+                        <h3 class="h5 fw-bold">Air-Conditioned Buses</h3>
+                        <p class="text-muted mb-0">
+                            Climate-controlled cabins, spacious seating, and onboard entertainment for year-round
+                            comfort.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-person-badge"></i></div>
+                        <h3 class="h5 fw-bold">Professional Drivers</h3>
+                        <p class="text-muted mb-0">
+                            Drivers undergo structured training in defensive driving, road safety, and passenger care.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card service-card p-4 bg-white">
+                        <div class="icon-box"><i class="bi bi-box-seam"></i></div>
+                        <h3 class="h5 fw-bold">Cargo &amp; Parcel</h3>
+                        <p class="text-muted mb-0">
+                            Reliable intercity cargo delivery and shipment tracking across an extensive terminal
+                            network.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transport Section -->
+    <section id="projects" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" style="color: var(--daewoo-navy);">Cargo &amp; Transport Projects</h2>
+                <p class="text-muted mb-0">Operating mass transit systems and nationwide logistics solutions.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-primary align-self-start mb-2">BRT</span>
+                        <h3 class="h5 fw-bold">Trans-Peshawar BRT</h3>
+                        <p class="text-muted mb-0">
+                            Operating partner for Khyber Pakhtunkhwa's flagship Bus Rapid Transit corridor.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-primary align-self-start mb-2">BRT</span>
+                        <h3 class="h5 fw-bold">Karachi Breeze Green Line BRT</h3>
+                        <p class="text-muted mb-0">
+                            Modern urban transit service featuring hybrid electric buses to lower emissions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-primary align-self-start mb-2">Metro Rail</span>
+                        <h3 class="h5 fw-bold">Orange Line Metro Train</h3>
+                        <p class="text-muted mb-0">
+                            Mass rapid transit rail operation supporting high-capacity daily urban commuters.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-primary align-self-start mb-2">Feeder Bus</span>
+                        <h3 class="h5 fw-bold">Lahore Speedo</h3>
+                        <p class="text-muted mb-0">
+                            City feeder bus network connecting neighborhoods with metro corridors in Lahore.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-primary align-self-start mb-2">Metro Bus</span>
+                        <h3 class="h5 fw-bold">Multan Metro Bus Service</h3>
+                        <p class="text-muted mb-0">
+                            Dedicated bus rapid corridor serving commuters across Multan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card project-card p-4">
+                        <span class="badge text-bg-warning text-dark align-self-start mb-2">Logistics</span>
+                        <h3 class="h5 fw-bold">Daewoo FastEx Cargo</h3>
+                        <p class="text-muted mb-0">
+                            24/7 cargo and logistics solutions for individual and commercial shipments.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Section -->
+    <section id="app" class="py-4">
+        <div class="container">
+            <div class="app-banner p-4 p-md-5">
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-8">
+                        <h2 class="fw-bold mb-2">Daewoo Mobile App Available</h2>
+                        <p class="mb-3 text-light opacity-90">
+                            Book tickets, check schedules, manage trips, and earn Daewoo Miles on Android and iOS.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="#" class="btn btn-light fw-semibold">
+                                <i class="bi bi-google-play me-1"></i> Google Play
+                            </a>
+                            <a href="#" class="btn btn-outline-light fw-semibold">
+                                <i class="bi bi-apple me-1"></i> App Store
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 text-lg-end">
+                        <div class="d-inline-flex flex-column align-items-center bg-white text-dark p-3 rounded-3">
+                            <i class="bi bi-qr-code fs-1"></i>
+                            <small class="fw-semibold mt-1">Scan to Download</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+                <div class="col-12 col-md-4">
+                    <h5 class="text-white fw-bold">DAEWOO EXPRESS</h5>
+                    <p class="small">
+                        Daewoo Pakistan Express Bus Service Limited — connecting cities across Pakistan with safe road
+                        travel and transit operations.
+                    </p>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <h6 class="text-white fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small d-grid gap-2">
+                        <li><a href="#booking">Book Bus Ticket</a></li>
+                        <li><a href="#services">Traveling Services</a></li>
+                        <li><a href="#projects">Cargo &amp; BRT Projects</a></li>
+                        <li><a href="#app">Mobile App</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-4">
+                    <h6 class="text-white fw-bold mb-3">Head Office &amp; Support</h6>
+                    <ul class="list-unstyled small d-grid gap-2">
+                        <li><i class="bi bi-geo-alt me-2"></i>231-A Ferozepur Road, Lahore, Pakistan</li>
+                        <li><i class="bi bi-telephone me-2"></i>UAN: 111-007-008 (24/7)</li>
+                        <li><i class="bi bi-envelope me-2"></i>info@daewoo.com.pk</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center small">
+                <p class="mb-2 mb-sm-0">&copy; Daewoo Pakistan Express Bus Service. All rights reserved.</p>
+                <div>
+                    <a href="#" class="me-3">Terms &amp; Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>
