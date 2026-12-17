@@ -7,7 +7,7 @@ Daewoo website interface - SMIT hackathon (2 hours). Built with HTML, CSS and Bo
 ### Live demos
 
 - P1: https://daewoo-express-interface.netlify.app
-- P2: P2 deploying
+- P2: https://daewoo-pakistan-express.netlify.app
 
 ### Structure
 
